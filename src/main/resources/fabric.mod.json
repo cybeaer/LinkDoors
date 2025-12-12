@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "linkdoors",
+	"version": "${version}",
+	"name": "LinkDoors",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/linkdoors/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.cybeaer.linkdoors.LinkDoors"
+		],
+		"client": [
+			"org.cybeaer.linkdoors.LinkDoorsClient"
+		]
+	},
+	"mixins": [
+		"linkdoors.mixins.json",
+		{
+			"config": "linkdoors.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
